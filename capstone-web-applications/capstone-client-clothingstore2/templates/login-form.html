@@ -1,0 +1,27 @@
+<div id="login-form" class="modal" role="dialog" aria-modal="true" aria-label="Sign in">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" >Sign in to the market</h5>
+        <button type="button" class="btn-close" onclick="hideModalForm()" data-bs-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="form-floating mb-3">
+          <input type="text" class="form-control" id="username" autocomplete="username" placeholder="username">
+          <label for="username">Username</label>
+        </div>
+        <div class="form-floating mb-3">
+          <input type="password" class="form-control" id="password" autocomplete="current-password" placeholder="password">
+          <label for="password">Password</label>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" onclick="hideModalForm()">Cancel</button>
+        <button type="button" class="btn btn-primary" onclick="login()">Sign in</button>
+      </div>
+    </div>
+  </div>
+
+</div>

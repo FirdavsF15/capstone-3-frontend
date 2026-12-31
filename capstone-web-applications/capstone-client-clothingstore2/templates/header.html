@@ -1,0 +1,35 @@
+{{#loggedin}}
+<div class="header-inner">
+    <div id="links" class="nav-leading">
+        <a class="brand" href="#" onclick="loadHome();return false;" aria-label="Battleworld Black Market home">
+            <img src="./images/logo.svg" alt="Battleworld Black Market">
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="#" onclick="loadHome();return false;">Market</a>
+            <a href="#" onclick="editProfile();return false;">Profile</a>
+        </nav>
+    </div>
+    <div class="nav-actions">
+        <span class="account-name">{{username}}</span>
+        <button class="cart nav-cart" onclick="showCart()" aria-label="View cart">
+            Cart <span id="cart-items">0</span>
+        </button>
+        <a href="#" class="nav-login" onclick="userService.logout();return false;">Sign out</a>
+    </div>
+</div>
+{{/loggedin}}
+{{#loggedout}}
+<div class="header-inner">
+    <div id="links" class="nav-leading">
+        <a class="brand" href="#" onclick="loadHome();return false;" aria-label="Battleworld Black Market home">
+            <img src="./images/logo.svg" alt="Battleworld Black Market">
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="#" onclick="loadHome();return false;">Market</a>
+        </nav>
+    </div>
+    <div class="nav-actions">
+        <a href="#" class="nav-login" onclick="showLoginForm();return false;">Sign in</a>
+    </div>
+</div>
+{{/loggedout}}

@@ -1,0 +1,67 @@
+<section class="market-hero" aria-labelledby="market-title">
+    <div class="hero-copy">
+        <span class="hero-kicker">The incursion exchange</span>
+        <h1 id="market-title">The Battleworld<br>Black Market</h1>
+        <p>Every universe falls. Everything has a price.</p>
+        <a class="hero-link" href="#catalog">Explore the collection <span aria-hidden="true">↓</span></a>
+    </div>
+    <div class="hero-art" aria-hidden="true"></div>
+</section>
+
+<aside class="filter-box" id="catalog" aria-label="Product filters">
+    <h2>Filters</h2>
+    <div class="filter-group">
+        <label for="category-select">Category</label>
+        <select id="category-select" class="form-select" onchange="setCategory(this)">
+            <option value="0">All categories</option>
+        </select>
+    </div>
+    <div class="filter-group">
+        <label for="subcategory-select">Subcategory</label>
+        <select id="subcategory-select" class="form-select" onchange="setSubcategory(this)">
+            <option value="">All subcategories</option>
+            <option>AI Tech</option>
+            <option>Alien Relic</option>
+            <option>Alien Tech</option>
+            <option>Ancient Relic</option>
+            <option>Asgardian</option>
+            <option>Cosmic Gear</option>
+            <option>Cosmic Relic</option>
+            <option>Cybernetics</option>
+            <option>Doom Armor</option>
+            <option>Doom Relic</option>
+            <option>Doom Tech</option>
+            <option>Forbidden Relic</option>
+            <option>Mutant Gear</option>
+            <option>Mutant Tech</option>
+            <option>Mystic Gear</option>
+            <option>Mystic Relic</option>
+            <option>Oscorp Tech</option>
+            <option>Pym Gear</option>
+            <option>Pym Tech</option>
+            <option>Quantum Relic</option>
+            <option>Rare Material</option>
+            <option>Spider Tech</option>
+            <option>Spy Tech</option>
+            <option>Stark Armor</option>
+            <option>Stark Tech</option>
+            <option>Street Gear</option>
+            <option>TVA Tech</option>
+            <option>Tactical Gear</option>
+            <option>Temporal Relic</option>
+            <option>Vibranium</option>
+            <option>Wakandan Tech</option>
+        </select>
+    </div>
+    <div class="filter-group price-filter">
+        <label for="min-price">Minimum price <strong>$<span id="min-price-display">0</span></strong></label>
+        <input type="range" class="form-range" id="min-price" min="0" max="900" value="0" oninput="document.getElementById('min-price-display').textContent=this.value" onchange="setMinPrice(this)">
+    </div>
+    <div class="filter-group price-filter">
+        <label for="max-price">Maximum price <strong>$<span id="max-price-display">900</span></strong></label>
+        <input type="range" class="form-range" id="max-price" min="0" max="900" value="900" oninput="document.getElementById('max-price-display').textContent=this.value" onchange="setMaxPrice(this)">
+    </div>
+</aside>
+<section id="content" class="content" aria-label="Product catalog" aria-live="polite">
+    <p class="catalog-loading">Loading the collection…</p>
+</section>

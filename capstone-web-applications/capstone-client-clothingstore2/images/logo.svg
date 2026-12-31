@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 58" role="img" aria-label="Battleworld Black Market">
+  <path d="M28 2 53 14 53 43 28 56 3 43 3 14Z" fill="#16271e" stroke="#bda46a" stroke-width="1.5"/>
+  <path d="M12 17 28 9 44 17 39 37 28 47 17 37Z" fill="#bda46a"/>
+  <path d="M17 20 28 25 39 20 36 30 28 37 20 30Z" fill="#16271e"/>
+  <text x="66" y="25" fill="#f0efe6" font-family="Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="1.4">BATTLEWORLD</text>
+  <text x="67" y="43" fill="#bda46a" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="4.2">BLACK MARKET</text>
+</svg>

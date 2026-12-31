@@ -1,0 +1,31 @@
+<div class="catalog-heading">
+    <h2>Market inventory</h2>
+    <span>{{count}} {{itemLabel}}</span>
+</div>
+{{#products}}
+<article class="product">
+    <button class="photo product-photo" type="button"
+            data-name="{{name}}" data-image="./images/products/{{imageUrl}}"
+            onclick="showImageDetailForm(this.dataset.name,this.dataset.image)" aria-label="View image of {{name}}">
+        <img src="./images/products/{{imageUrl}}" alt="{{name}}" loading="lazy" onerror="this.onerror=null;this.src='./images/products/no-image.jpg'">
+    </button>
+    <div class="product-body">
+        <span class="product-type">{{subCategory}}</span>
+        <h3>{{name}}</h3>
+        <p>{{description}}</p>
+        <div class="product-meta">
+            <strong class="price">${{displayPrice}}</strong>
+            <span class="stock-count">{{stock}} in stock</span>
+        </div>
+        <div class="add-button">
+            <button class="btn btn-success" onclick="cartService.addToCart({{productId}})">Add to cart <span aria-hidden="true">+</span></button>
+        </div>
+    </div>
+</article>
+{{/products}}
+{{#empty}}
+<div class="empty-state">
+    <h3>No items found</h3>
+    <p>Try changing your category, subcategory or price range.</p>
+</div>
+{{/empty}}
